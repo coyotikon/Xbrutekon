@@ -10,4 +10,4 @@ cd XBrutekon.py
 
 chmod +x XBrutekon.py
 
-./XBrutekon.py  ou  bash XBrutekon.py
+./XBrutekon.py
